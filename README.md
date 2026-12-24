@@ -1,10 +1,5 @@
 
-<h2 align="center">🎄 Christmas Countdown 🎅</h2>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/realpnut/christmas-countdown/main/countdown.svg" width="500" alt="Christmas Countdown" />
-</p>
-
+<h2 align="center">🎄 Merry Christmas 🎅</h2>
  <p align="center">
   <img src="assets/alpz.jpg" alt="Alpine mountains" width="850" />
 </p>

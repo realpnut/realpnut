@@ -110,7 +110,7 @@
 </p>
 
 <p align="center">
-  Won a Raspberry Pi 5 at BSides
+  Won a Raspberry Pi 5 at BSides - 89 days ago
 </p>
 
 <h3 align="center">06 / crypto wallets</h3>
@@ -138,7 +138,7 @@
 </p>
 
 <p align="center">
-  <samp>LAST UPDATE · 21.11.2026</samp>
+  <samp>LAST UPDATE · 24.12.2026</samp>
   <br /><br />
   <sub>"An idiot admires complexity, a genius admires simplicity." ~ Terry A. Davis. We miss u</sub>
 </p>

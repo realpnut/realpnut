@@ -1,5 +1,5 @@
 
-<h2 align="center">🎄 Merry Christmas 🎅</h2>
+<!-- <h2 align="center">🎄 Merry Christmas 🎅</h2> -->
  <p align="center">
   <img src="assets/alpz.jpg" alt="Alpine mountains" width="850" />
 </p>
